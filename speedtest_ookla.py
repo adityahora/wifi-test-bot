@@ -39,7 +39,7 @@ with sync_playwright() as p:
     }
 
     start_loop = time.perf_counter()
-    while time.perf_counter() - start_loop < run_time:
+    while time.perf_counter() - start_loop < run_time*60:
         browser = p.chromium.launch(headless=False)
         page = browser.new_page()
 
